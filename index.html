@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zebra TC53e scanner &amp; NFC test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Zebra TC53e test page</h1>
+
+  <section>
+    <h2>Barcode scanner (hardware trigger)</h2>
+    <p class="hint">Press the yellow scan trigger. DataWedge must send the data as keystrokes followed by ENTER (see README).</p>
+    <form id="scan-form" autocomplete="off">
+      <label>Live input (DataWedge types here)
+        <input id="scan-input" type="text" inputmode="none" autofocus>
+      </label>
+      <label>Last barcode
+        <input id="scan-result" name="barcode" type="text" readonly>
+      </label>
+      <label>Scanned at
+        <input id="scan-time" name="scannedAt" type="text" readonly>
+      </label>
+      <label>Scan count
+        <input id="scan-count" name="count" type="number" value="0" readonly>
+      </label>
+      <label>History
+        <textarea id="scan-history" rows="5" readonly></textarea>
+      </label>
+      <button type="reset" id="scan-reset">Clear</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>NFC</h2>
+    <p class="hint">Requires Chrome on Android over HTTPS (Web NFC). Tap "Start NFC", then hold a tag against the back of the device for at least 5 seconds.</p>
+    <button type="button" id="nfc-start">Start NFC</button>
+    <form id="nfc-form" autocomplete="off">
+      <label>Tag ID (serial number)
+        <input id="nfc-id" name="id" type="text" readonly>
+      </label>
+      <label>Tag data
+        <textarea id="nfc-data" name="data" rows="5" readonly></textarea>
+      </label>
+      <label>Write status
+        <input id="nfc-write" name="writeStatus" type="text" readonly>
+      </label>
+    </form>
+    <pre id="nfc-log"></pre>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

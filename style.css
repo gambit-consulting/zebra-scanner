@@ -1,0 +1,9 @@
+body { font-family: sans-serif; margin: 0; padding: 12px; background: #f4f4f4; }
+h1 { font-size: 1.3em; }
+h2 { font-size: 1.1em; margin-top: 0; }
+section { background: #fff; border-radius: 6px; padding: 12px; margin-bottom: 12px; }
+label { display: block; margin-bottom: 8px; font-size: 0.9em; }
+input, textarea { display: block; width: 100%; box-sizing: border-box; font-size: 1em; padding: 6px; }
+button { font-size: 1em; padding: 8px 16px; }
+.hint { color: #666; font-size: 0.85em; }
+#nfc-log { background: #222; color: #0f0; padding: 8px; font-size: 0.8em; white-space: pre-wrap; min-height: 3em; }
